@@ -10,3 +10,7 @@ tags:
     highlight: false
   - name: Astro
     highlight: false
+  - name: React
+    highlight: false
+  - name: NextJS
+    highlight: false
