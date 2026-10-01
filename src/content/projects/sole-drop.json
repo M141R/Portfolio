@@ -1,0 +1,9 @@
+{
+  "title": "SoleDrop",
+  "order": 1,
+  "image": "../../assets/project/sole-drop/image.png",
+  "description": "Watches online outlets and ping you the second your shoe drops in price or restocks in your size",
+  "category": "Price Tracker",
+  "link": "https://soledrop.itsmihir.me",
+  "color": "#DEF6B6"
+}
